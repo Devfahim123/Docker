@@ -1,0 +1,14 @@
+{
+  "P101": {
+    "name": "Ali",
+    "city": "charsadda",
+    "age": "19",
+    "gender": "male"
+  },
+  "P102": {
+    "name": "Ahmed",
+    "city": "peshawar",
+    "age": "25",
+    "gender": "male"
+  }
+}

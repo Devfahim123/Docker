@@ -1,0 +1,19 @@
+[project]
+name = "docker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "fahimgcmschd", email = "fahim.gcmschd@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.139.2",
+]
+
+[project.scripts]
+docker = "docker:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
